@@ -1,5 +1,7 @@
 # AI Journey Lab
 
+[main 브랜치로 이동](https://github.com/jungbumwoo/ai-journey-lab/tree/main)
+
 Andrej Karpathy의 [Neural Networks: Zero to Hero](https://github.com/karpathy/nn-zero-to-hero/tree/master) 학습용입니다.
 ai, deep learning 의 기본 개념을 직접 구현. 학습 과정과 실험 결과를 주피터 노트북에 기록합니다.
 
